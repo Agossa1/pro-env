@@ -1117,7 +1117,3 @@ npm run dev      # http://localhost:5173
         ↓ clôture
 [Mission complétée]
 ```
-
----
-
-*Documentation générée le 27 août 2026 — compilée depuis les README des 12 modules backend de la plateforme SIGIE.*
